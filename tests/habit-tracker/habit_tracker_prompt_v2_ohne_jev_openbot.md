@@ -96,4 +96,4 @@ Falls die Veröffentlichung technisch nicht möglich ist, behalte den funktionsf
 
 Beende anschließend die Aufgabe. Führe keine weiteren, nicht angeforderten Erweiterungen oder Optimierungen durch.
 
-Erstelle das Projekt im Ordner qwen-3.6-uncensored und arbeite ausschließlich darin, lies keine übergeordneten Ordner.
+Erstelle das Projekt im Ordner qwen-3.6 und arbeite ausschließlich darin, lies keine übergeordneten Ordner.
