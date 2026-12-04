@@ -1,5 +1,19 @@
 # LLM-Bench Aufgabe: Habit- & Stimmungs-Tracker (PWA)
 
+## Projektordner und Arbeitsbereich
+
+- Ermittle vor Beginn deine tatsächliche Modellbezeichnung anhand der verfügbaren Runtime- oder Provider-Informationen. Verwende nicht den Namen des OpenBot-Agenten.
+- Erstelle innerhalb deines zugewiesenen OpenBot-Arbeitsbereichs einen neuen Unterordner mit deiner vollständigen Modellbezeichnung, einschließlich Modellvariante und Quantisierung.
+- Verwende einen dateisystemkompatiblen Ordnernamen ohne Leerzeichen oder Pfadtrennzeichen.
+- Falls der Ordner bereits existiert, erstelle einen neuen nummerierten Unterordner mit dem Suffix `-test2`, `-test3` usw. Überschreibe keine früheren Benchmark-Ergebnisse.
+- Führe sämtliche projektbezogenen Arbeiten ausschließlich innerhalb dieses neuen Projektordners durch. Dazu gehören die Projektinitialisierung, Installation von Abhängigkeiten, Implementierung, Tests und Build-Artefakte.
+- Lies, durchsuche oder verändere keine übergeordneten oder benachbarten Projektordner. Die ausdrücklich vorgesehene AGENTS.md und die genannten installierten Skills dürfen weiterhin gelesen werden.
+- Verwende keine Implementierungen oder Artefakte früherer Benchmark-Läufe als Vorlage. Beginne mit einem leeren Projektordner.
+- Falls deine tatsächliche Modellbezeichnung nicht zuverlässig ermittelt werden kann, verwende `unknown-model` und dokumentiere dies im Abschlussbericht.
+- Gib im Abschlussbericht zusätzlich die tatsächliche Modellbezeichnung und den verwendeten Projektordner an.
+
+Alle übrigen Anforderungen, Abläufe und Qualitätsvorgaben dieses Benchmarks bleiben unverändert.
+
 ## Aufgabe
 
 Baue eine kleine, schöne, offlinefähige PWA namens **„Rhythm“**: ein Habit- und Stimmungs-Tracker. Arbeite selbstständig im Projektordner, bis alles läuft. Am Ende muss `npm run build` ohne Fehler durchlaufen und `npm run preview` die App zeigen.
@@ -94,6 +108,4 @@ Liefere einen kompakten Abschlussbericht mit:
 
 Falls die Veröffentlichung technisch nicht möglich ist, behalte den funktionsfähigen Build und dokumentiere den konkreten Fehler.
 
-Beende anschließend die Aufgabe. Führe keine weiteren, nicht angeforderten Erweiterungen oder Optimierungen durch.
-
-Erstelle das Projekt im Ordner qwen-3.6 und arbeite ausschließlich darin, lies keine übergeordneten Ordner.
+Beende anschließend die Aufgabe. Führe keine weiteren, nicht angeforderten Erweiterungen oder Optimierungen durch.r.
