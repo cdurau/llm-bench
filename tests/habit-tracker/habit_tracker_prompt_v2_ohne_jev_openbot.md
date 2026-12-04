@@ -91,7 +91,7 @@ Nutze nach Möglichkeit deine Browser-Tools, um die Anwendung tatsächlich zu te
 
 1. Führe `npm run build` erfolgreich aus.
 2. Prüfe die gebaute Anwendung über `npm run preview`.
-3. Veröffentliche die fertige Anwendung über OpenBots verfügbare Publish-Funktion (`openbot publish`). Prüfe bei Bedarf vorher die Hilfe des Befehls.
+3. Veröffentliche die fertige Anwendung über das in OpenBot verfügbare Site-Hosting-Tool (openbot.publish_site). Nutze den dafür installierten Skill und halte dich an dessen Anweisungen. Verwende keine nicht vorhandene Publish-CLI.
 4. Überprüfe, ob die veröffentlichte URL erreichbar ist.
 
 Veröffentliche ausschließlich die fertige Anwendung, keine Zugangsdaten, Umgebungsvariablen oder anderen Projektdateien.
