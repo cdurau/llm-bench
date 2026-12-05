@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans:
+    'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue',
+    'Geist Sans', sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, 'JetBrains Mono', 'Geist Mono', monospace;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+}
+
+:root {
+  --canvas: #fbfbfa;
+  --surface: #ffffff;
+  --line: #eaeaea;
+  --ink: #2f3437;
+  --ink-soft: #787774;
+  --accent: #346538;
+  --accent-soft: #edf3ec;
+  --accent-ink: #346538;
+  --danger: #9f2f2d;
+  --danger-soft: #fdebec;
+  color-scheme: light;
+}
+
+.dark {
+  --canvas: #151614;
+  --surface: #1e201c;
+  --line: rgba(255, 255, 255, 0.09);
+  --ink: #e8e6e1;
+  --ink-soft: #9c9a94;
+  --accent: #8fbfa1;
+  --accent-soft: #24352a;
+  --accent-ink: #a9cfb7;
+  --danger: #e5a3a1;
+  --danger-soft: #3a2524;
+  color-scheme: dark;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-rise {
+    animation: rise 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--index, 0) * 60ms);
+  }
+  .animate-pop {
+    animation: pop 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .check-draw path {
+    stroke-dasharray: 24;
+    stroke-dashoffset: 24;
+    animation: draw 0.3s ease-out 0.05s forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise,
+  .animate-pop,
+  .check-draw path {
+    animation: none;
+  }
+  .check-draw path {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.9);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
