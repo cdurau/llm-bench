@@ -3,7 +3,7 @@
 ## Projektordner und Arbeitsbereich
 
 - Ermittle vor Beginn deine tatsächliche Modellbezeichnung anhand der verfügbaren Runtime- oder Provider-Informationen. Verwende nicht den Namen des OpenBot-Agenten.
-- Erstelle innerhalb deines zugewiesenen OpenBot-Arbeitsbereichs einen neuen Unterordner mit deiner vollständigen Modellbezeichnung, einschließlich Modellvariante und Quantisierung.
+- Erstelle innerhalb deines zugewiesenen OpenBot-Arbeitsbereichs einen neuen Unterordner mit deiner vollständigen Modellbezeichnung und "-splash" als Präfix, einschließlich Modellvariante und Quantisierung.
 - Verwende einen dateisystemkompatiblen Ordnernamen ohne Leerzeichen oder Pfadtrennzeichen.
 - Falls der Ordner bereits existiert, erstelle einen neuen nummerierten Unterordner mit dem Suffix `-test2`, `-test3` usw. Überschreibe keine früheren Benchmark-Ergebnisse.
 - Führe sämtliche projektbezogenen Arbeiten ausschließlich innerhalb dieses neuen Projektordners durch. Dazu gehören die Projektinitialisierung, Installation von Abhängigkeiten, Implementierung, Tests und Build-Artefakte.
