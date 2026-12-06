@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Rhythm — Habits und Stimmung festhalten. Alles bleibt lokal auf deinem Gerät."
+    />
+    <meta name="theme-color" content="#F7F6F3" />
+    <meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)" />
+    <title>Rhythm</title>
+    <script>
+      // Theme vor dem ersten Paint setzen (Spiegel aus IndexedDB/localStorage).
+      try {
+        var t = localStorage.getItem('rhythm-theme')
+        if (
+          t === 'dark' ||
+          (t !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {
+        /* noop */
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
