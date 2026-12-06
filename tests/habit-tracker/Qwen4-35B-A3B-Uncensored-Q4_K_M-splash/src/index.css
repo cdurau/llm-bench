@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-line: var(--border);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+:root {
+  --bg: #f7f6f3;
+  --card: #ffffff;
+  --border: #eaeaea;
+  --text: #1c1b1a;
+  --muted: #787774;
+  --accent: #346538;
+  --accent-soft: #edf3ec;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #191817;
+  --card: #211f1e;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #f2f1ee;
+  --muted: #a5a29c;
+  --accent: #9ec7a8;
+  --accent-soft: rgba(158, 199, 168, 0.14);
+  color-scheme: dark;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    'SF Pro Display',
+    'Geist Sans',
+    'Helvetica Neue',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.4);
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.check-pop {
+  animation: pop 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up {
+  animation: fade-up 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .check-pop,
+  .fade-up {
+    animation: none;
+  }
+}
